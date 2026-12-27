@@ -1,9 +1,13 @@
 version: 1
-frontends:
-  - framework: web
-    spec:
-      artifactDir: dist
-      buildCommands: []
-      pages:
-        - path: /**
+frontend:
+  phases:
+    build:
+      commands:
+        - echo 'Building Amplify app'
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
+  cache:
+    paths: []
 
