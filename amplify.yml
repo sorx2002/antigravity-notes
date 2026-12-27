@@ -1,1 +1,9 @@
-{"version":"1","frontends":[{"framework":"web","spec":{"artifactDir":"dist","buildCommands":[],"pages":[{"path":"/**"}]}}]}
+version: 1
+frontends:
+  - framework: web
+    spec:
+      artifactDir: dist
+      buildCommands: []
+      pages:
+        - path: /**
+
